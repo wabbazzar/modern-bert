@@ -1,0 +1,106 @@
+{
+  "glue": {
+    "base": {
+      "BERT": 84.7,
+      "RoBERTa": 86.4,
+      "DeBERTaV3": 88.1,
+      "NomicBERT": 84.0,
+      "GTE-en-MLM": 85.6,
+      "ModernBERT": 88.4
+    },
+    "large": {
+      "BERT": 85.2,
+      "RoBERTa": 88.9,
+      "DeBERTaV3": 91.4,
+      "GTE-en-MLM": 87.6,
+      "ModernBERT": 90.4
+    }
+  },
+  "beir_dpr": {
+    "base": {
+      "BERT": 38.9,
+      "RoBERTa": 37.7,
+      "DeBERTaV3": 20.2,
+      "NomicBERT": 41.0,
+      "GTE-en-MLM": 41.4,
+      "ModernBERT": 41.6
+    },
+    "large": {
+      "BERT": 38.9,
+      "RoBERTa": 41.4,
+      "DeBERTaV3": 25.6,
+      "GTE-en-MLM": 42.5,
+      "ModernBERT": 44.0
+    }
+  },
+  "beir_colbert": {
+    "base": {
+      "BERT": 49.0,
+      "RoBERTa": 48.7,
+      "DeBERTaV3": 47.1,
+      "NomicBERT": 49.9,
+      "GTE-en-MLM": 48.2,
+      "ModernBERT": 51.3
+    },
+    "large": {
+      "BERT": 49.5,
+      "RoBERTa": 49.8,
+      "DeBERTaV3": 46.7,
+      "GTE-en-MLM": 50.7,
+      "ModernBERT": 52.4
+    }
+  },
+  "code": {
+    "codesearchnet_base": {
+      "BERT": 41.2,
+      "RoBERTa": 44.3,
+      "DeBERTaV3": 17.5,
+      "NomicBERT": 41.6,
+      "GTE-en-MLM": 44.9,
+      "ModernBERT": 56.4
+    },
+    "codesearchnet_large": {
+      "BERT": 41.6,
+      "RoBERTa": 47.3,
+      "DeBERTaV3": 21.2,
+      "GTE-en-MLM": 40.5,
+      "ModernBERT": 59.5
+    },
+    "stackqa_base": {
+      "BERT": 59.5,
+      "RoBERTa": 59.6,
+      "DeBERTaV3": 18.6,
+      "NomicBERT": 61.4,
+      "GTE-en-MLM": 71.4,
+      "ModernBERT": 73.6
+    },
+    "stackqa_large": {
+      "BERT": 60.8,
+      "RoBERTa": 68.1,
+      "DeBERTaV3": 19.7,
+      "GTE-en-MLM": 66.9,
+      "ModernBERT": 83.9
+    }
+  },
+  "mldr": {
+    "base_ood": {
+      "NomicBERT": 26.7,
+      "GTE-en-MLM": 34.3,
+      "ModernBERT": 27.4
+    },
+    "base_id": {
+      "NomicBERT": 30.3,
+      "GTE-en-MLM": 44.4,
+      "ModernBERT": 44.0
+    },
+    "base_colbert": {
+      "NomicBERT": 61.3,
+      "GTE-en-MLM": 69.3,
+      "ModernBERT": 80.2
+    },
+    "large_colbert": {
+      "GTE-en-MLM": 71.3,
+      "ModernBERT": 80.4
+    }
+  }
+}

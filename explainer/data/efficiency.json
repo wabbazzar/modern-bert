@@ -1,0 +1,60 @@
+{
+  "speed": {
+    "short_fixed": {
+      "BERT_base": 180.4,
+      "RoBERTa_base": 179.9,
+      "DeBERTaV3_base": 70.2,
+      "NomicBERT_base": 117.1,
+      "GTE-en-MLM_base": 123.7,
+      "ModernBERT_base": 148.1,
+      "BERT_large": 54.4,
+      "RoBERTa_large": 42.0,
+      "DeBERTaV3_large": 24.6,
+      "GTE-en-MLM_large": 38.7,
+      "ModernBERT_large": 52.3
+    },
+    "short_variable": {
+      "ModernBERT_base": 147.3,
+      "GTE-en-MLM_xformers_base": 128.6,
+      "ModernBERT_large": 52.9,
+      "GTE-en-MLM_xformers_large": 40.4
+    },
+    "long_fixed": {
+      "NomicBERT_base": 46.1,
+      "GTE-en-MLM_base": 46.8,
+      "ModernBERT_base": 123.7,
+      "GTE-en-MLM_large": 16.2,
+      "ModernBERT_large": 46.8
+    },
+    "long_variable": {
+      "NomicBERT_base": 23.1,
+      "GTE-en-MLM_xformers_base": 67.3,
+      "ModernBERT_base": 133.8,
+      "GTE-en-MLM_xformers_large": 22.8,
+      "ModernBERT_large": 49.8
+    }
+  },
+  "memory": {
+    "batch_size_short": {
+      "BERT_base": 1096,
+      "RoBERTa_base": 664,
+      "DeBERTaV3_base": 236,
+      "NomicBERT_base": 588,
+      "GTE-en-MLM_base": 640,
+      "ModernBERT_base": 1604,
+      "BERT_large": 792,
+      "RoBERTa_large": 460,
+      "DeBERTaV3_large": 134,
+      "GTE-en-MLM_large": 472,
+      "ModernBERT_large": 770
+    },
+    "batch_size_long": {
+      "NomicBERT_base": 36,
+      "GTE-en-MLM_base": 38,
+      "ModernBERT_base": 98,
+      "GTE-en-MLM_large": 28,
+      "ModernBERT_large": 48
+    }
+  },
+  "gpus": ["T4", "A10", "L4", "RTX 3090", "RTX 4090", "A100", "H100"]
+}
