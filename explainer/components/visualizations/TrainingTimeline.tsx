@@ -315,14 +315,14 @@ export default function TrainingTimeline() {
               </linearGradient>
             </defs>
             <path
-              d="M 0 48 L 5 20 L 80 20 L 100 45"
+              d="M 0 48 L 5 20 L 90 20 L 100 45"
               fill="none"
               stroke="url(#lrGradient)"
               strokeWidth="2"
             />
             <circle cx="0" cy="48" r="2" fill="#14b8a6" />
             <circle cx="5" cy="20" r="2" fill="#14b8a6" />
-            <circle cx="80" cy="20" r="2" fill="#06b6d4" />
+            <circle cx="90" cy="20" r="2" fill="#06b6d4" />
             <circle cx="100" cy="45" r="2" fill="#06b6d4" />
           </svg>
         </div>

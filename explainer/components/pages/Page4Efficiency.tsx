@@ -5,6 +5,7 @@ import { Zap, Cpu, TrendingUp } from 'lucide-react';
 import UnpaddingVisualizer from '@/components/visualizations/UnpaddingVisualizer';
 import FlashAttentionDemo from '@/components/visualizations/FlashAttentionDemo';
 import GPUUtilization from '@/components/visualizations/GPUUtilization';
+import Acronym from '@/components/ui/Acronym';
 
 export default function Page4Efficiency() {
   return (
@@ -111,7 +112,7 @@ export default function Page4Efficiency() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-400">•</span>
-                  Poor GPU utilization
+                  Poor <Acronym>GPU</Acronym> utilization
                 </li>
               </ul>
             </div>
@@ -171,7 +172,7 @@ export default function Page4Efficiency() {
               <ul className="space-y-2 text-sm text-zinc-400">
                 <li className="flex items-start gap-2">
                   <span className="text-red-400">•</span>
-                  Standard attention: multiple HBM reads/writes
+                  Standard attention: multiple <Acronym>HBM</Acronym> reads/writes
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-red-400">•</span>
@@ -195,11 +196,11 @@ export default function Page4Efficiency() {
               <ul className="space-y-2 text-sm text-zinc-400">
                 <li className="flex items-start gap-2">
                   <span className="text-amber-400">•</span>
-                  IO-aware algorithm: minimize HBM access
+                  <Acronym>I/O</Acronym>-aware algorithm: minimize <Acronym>HBM</Acronym> access
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-amber-400">•</span>
-                  Process attention in chunks on fast SRAM
+                  Process attention in chunks on fast <Acronym>SRAM</Acronym>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-amber-400">•</span>
@@ -230,7 +231,7 @@ export default function Page4Efficiency() {
               Part 3: Hardware-Aware Model Design
             </h2>
             <p className="text-zinc-400">
-              Designed for real GPUs, not theoretical efficiency
+              Designed for real <Acronym>GPU</Acronym>s, not theoretical efficiency
             </p>
           </div>
 

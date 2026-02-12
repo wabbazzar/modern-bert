@@ -5,6 +5,7 @@ import { useState } from 'react';
 import { Play, Pause, RotateCw, Layers } from 'lucide-react';
 import RoPEVisualizer from '@/components/visualizations/RoPEVisualizer';
 import AttentionLayerStack from '@/components/visualizations/AttentionLayerStack';
+import Acronym from '@/components/ui/Acronym';
 
 export default function Page3LongContext() {
   const [isRoPEPlaying, setIsRoPEPlaying] = useState(true);
@@ -129,7 +130,7 @@ export default function Page3LongContext() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-cyan-400">•</span>
-                  Used in modern LLMs (Llama, Gemma, etc.)
+                  Used in modern <Acronym>LLM</Acronym>s (Llama, Gemma, etc.)
                 </li>
               </ul>
             </div>

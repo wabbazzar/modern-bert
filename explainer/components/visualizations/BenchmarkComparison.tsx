@@ -76,9 +76,8 @@ export default function BenchmarkComparison({
     // Extract datasets (handle both direct data and nested by size)
     let datasets: ModelScores;
 
-    // Check if data has size variants (base/large)
-    const firstValue = Object.values(benchmarkData)[0];
-    if (firstValue && typeof firstValue === 'object' && ('base' in firstValue || 'large' in firstValue)) {
+    // Check if data has size variants (base/large) at the top level
+    if ('base' in benchmarkData || 'large' in benchmarkData) {
       datasets = (benchmarkData as any)[modelSize] as ModelScores;
     } else {
       datasets = benchmarkData as unknown as ModelScores;
@@ -190,7 +189,7 @@ export default function BenchmarkComparison({
       .attr('font-size', '14px')
       .attr('font-weight', 'bold')
       .style('opacity', 0)
-      .text(d => d.score.toFixed(1))
+      .text(d => Number(d.score).toFixed(1))
       .transition()
       .duration(800)
       .delay((d, i) => i * 100 + 400)

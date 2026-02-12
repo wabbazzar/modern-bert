@@ -5,6 +5,7 @@ import { useState } from 'react';
 import { Trophy, Code, Search, BookOpen, BarChart3 } from 'lucide-react';
 import BenchmarkComparison from '@/components/visualizations/BenchmarkComparison';
 import benchmarkData from '@/data/benchmarks.json';
+import Acronym from '@/components/ui/Acronym';
 
 type ModelSize = 'base' | 'large';
 type TaskFilter = 'all' | 'nlu' | 'retrieval' | 'code' | 'long-context';
@@ -61,7 +62,7 @@ export default function Page6Performance() {
             </div>
             <p className="text-sm text-zinc-300 max-w-3xl mx-auto">
               ModernBERT isn&apos;t just faster and more efficient - it achieves state-of-the-art
-              performance on GLUE (NLU), BEIR (retrieval), CodeSearchNet (code), and MLDR
+              performance on <Acronym>GLUE</Acronym> (<Acronym>NLU</Acronym>), <Acronym>BEIR</Acronym> (retrieval), CodeSearchNet (code), and MLDR
               (long-context). No compromises.
             </p>
           </motion.div>
