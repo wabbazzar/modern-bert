@@ -58,6 +58,7 @@ ModernBERT is a state-of-the-art encoder model developed by Answer.AI and LightO
 
 ## Resources
 
+- **[Interactive Explainer](https://wabbazzar.github.io/modern-bert/)** - Visual guide to ModernBERT's architecture
 - [GitHub Repository](https://github.com/AnswerDotAI/ModernBERT)
 - [HuggingFace Blog Post](https://huggingface.co/blog/modernbert)
 - [HuggingFace Models](https://huggingface.co/answerdotai)
